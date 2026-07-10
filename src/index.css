@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-headline-md: "Manrope", sans-serif;
+  --font-headline-lg: "Manrope", sans-serif;
+  --font-body-md: "Inter", sans-serif;
+
+  --color-primary: #003d9b;
+  --color-primary-container: #0052cc;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #c4d2ff;
+  
+  --color-secondary: #006a65;
+  --color-secondary-container: #6ff7ee;
+  --color-on-secondary: #ffffff;
+  
+  --color-tertiary: #432f9c;
+  --color-tertiary-container: #5b49b5;
+  --color-on-tertiary: #ffffff;
+  
+  --color-surface: #f8f9fb;
+  --color-on-surface: #191c1e;
+  --color-on-surface-variant: #434654;
+  --color-outline: #737685;
+  --color-outline-variant: #c3c6d6;
+  
+  --color-surface-container-low: #f3f4f6;
+  --color-surface-container: #edeef0;
+  --color-surface-container-high: #e7e8ea;
+  --color-surface-container-lowest: #ffffff;
+}
+
+@layer utilities {
+  .glass-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(225, 226, 230, 0.6);
+    box-shadow: 0px 4px 20px rgba(9, 30, 66, 0.04);
+  }
+
+  .ai-insight-border {
+    position: relative;
+  }
+  
+  .ai-insight-border::after {
+    content: '';
+    position: absolute;
+    inset: -1px;
+    padding: 1px;
+    border-radius: inherit;
+    background: linear-gradient(135deg, #006a65, #003d9b);
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    pointer-events: none;
+    opacity: 0.25;
+  }
+
+  .animate-spin-slow {
+    animation: spin 8s linear infinite;
+  }
+}
+
+body {
+  background-color: #f8f9fb;
+  color: #191c1e;
+}
+

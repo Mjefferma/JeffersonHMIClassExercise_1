@@ -1,0 +1,6 @@
+{
+  "name": "MediSync AI Portal",
+  "description": "A clinical virtual-office portal featuring specialized healthcare AI agents, interactive patient experience monitoring, complaint triage, and data dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
